@@ -22,3 +22,14 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Capacitor native build artifacts
+android/app/build/
+android/.gradle/
+ios/App/Pods/
+ios/App/build/
+ios/App/DerivedData/
+
+# Release signing — NEVER commit these
+android/app/release.keystore
+android/keystore.properties

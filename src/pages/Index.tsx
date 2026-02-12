@@ -213,14 +213,14 @@ export default function Index() {
       </motion.div>
     </motion.div>
   );
-  return <div className="min-h-screen bg-background text-foreground overflow-hidden">
+  return <div className="bg-background text-foreground overflow-hidden" style={{ height: '100dvh', paddingTop: 'env(safe-area-inset-top)', paddingBottom: 'env(safe-area-inset-bottom)' }}>
     {/* Background Effects */}
     <div className="fixed inset-0 overflow-hidden pointer-events-none">
       <div className="absolute top-0 left-1/4 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
       <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-accent/5 rounded-full blur-3xl" />
     </div>
 
-    <div className="relative z-10 h-screen flex flex-col">
+    <div className="relative z-10 h-full flex flex-col">
       {/* Header with Settings and User Menu */}
       <div className="flex items-center justify-between px-4 py-0">
         <Header />
@@ -291,7 +291,7 @@ export default function Index() {
           }}>
             {/* Camera - expands to fullscreen when recording, tappable to start/stop */}
             <motion.div
-              className={isRecording ? "fixed inset-0 z-40" : "flex-[4] min-h-0 p-2 cursor-pointer"}
+              className={isRecording ? "fixed inset-0 z-40" : "flex-1 min-h-0 p-2 cursor-pointer"}
               layout
               transition={{ duration: 0.3, ease: "easeInOut" }}
               onClick={!isRecording ? handleCameraTap : undefined}
@@ -318,8 +318,8 @@ export default function Index() {
               )}
             </motion.div>
 
-            {/* Bottom Section - 20% */}
-            <div className="flex-1 flex-col gap-3 px-4 bg-background/80 backdrop-blur-sm flex items-center justify-center py-[20px]">
+            {/* Bottom Section - shrink to content only */}
+            <div className="shrink-0 flex flex-col gap-2 px-4 py-3 bg-background/80 backdrop-blur-sm items-center">
               {/* Compact Sentence */}
               <div className="text-center">
                 {sentencesLoading ? <p className="text-lg font-medium text-muted-foreground">Loading...</p> : currentSentence ? <>

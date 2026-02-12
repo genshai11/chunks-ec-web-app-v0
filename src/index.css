@@ -94,6 +94,23 @@
 }
 
 @layer base {
+  /* Fix Android WebView full-height layout for Capacitor.
+     Problem: Capacitor Keyboard plugin (resize:'body') writes inline
+     style.height on <body>, breaking CSS height-chain on 2nd+ renders.
+     Solution: #root uses 100dvh — viewport-relative, ignores body height. */
+  html, body {
+    height: 100%;
+  }
+
+  #root {
+    /* dvh = dynamic viewport height: always equals visible screen height,
+       unaffected by inline body styles or keyboard plugin side-effects. */
+    min-height: 100vh;      /* safe fallback for older WebViews */
+    min-height: 100dvh;     /* overrides above in modern Chromium WebView */
+    display: flex;
+    flex-direction: column;
+  }
+
   * {
     @apply border-border;
   }

@@ -4,7 +4,11 @@
       "Bash(wc:*)",
       "Bash(npm run build:*)",
       "Bash(dir:*)",
-      "Bash(npm run test:*)"
+      "Bash(npm run test:*)",
+      "Bash(npm install:*)",
+      "Bash(npx cap init \"Chunks EC\" com.genshai.chunksec --web-dir dist)",
+      "Bash(npx cap add:*)",
+      "Bash(npx cap sync:*)"
     ]
   }
 }

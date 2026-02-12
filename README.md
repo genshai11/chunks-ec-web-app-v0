@@ -1,73 +1,110 @@
-# Welcome to your Lovable project
+# Chunks - English Speaking Practice App
 
-## Project info
+## Overview
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+Chunks is an innovative English speaking practice application that provides real-time feedback and analysis to help users improve their pronunciation, fluency, and communication skills. The app combines advanced audio processing, face tracking, and AI-powered analysis to deliver personalized insights on your speaking performance.
 
-## How can I edit this code?
+## Features
 
-There are several ways of editing your application.
+- **Real-time Audio Analysis**: Advanced voice recognition and pronunciation assessment
+- **Face Tracking**: Eye contact, hand movement, and facial expression analysis
+- **Interactive Practice**: Engaging sentence-based exercises with immediate feedback
+- **Progress Tracking**: Detailed analytics of your improvement over time
+- **Cross-platform Support**: Works on web browsers and mobile devices (iOS/Android)
+- **Voice Activity Detection (VAD)**: Intelligent detection of speech segments
+- **Visual Feedback**: Waveform visualization and real-time audio level indicators
 
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
+## Technologies Used
 
 This project is built with:
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+- **Frontend**: React, TypeScript, Vite
+- **UI Components**: shadcn/ui, Radix UI, Tailwind CSS
+- **Animation**: Framer Motion
+- **Audio Processing**: Deepgram SDK, TensorFlow.js, MediaPipe
+- **Mobile Support**: Capacitor (for iOS and Android builds)
+- **Database**: Supabase
+- **State Management**: React Hooks, TanStack Query
+- **Form Handling**: React Hook Form, Zod
+- **Data Visualization**: Recharts
+- **Icons**: Lucide React
 
-## How can I deploy this project?
+## Getting Started
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+### Prerequisites
 
-## Can I connect a custom domain to my Lovable project?
+- Node.js (version 18 or higher)
+- npm or bun package manager
 
-Yes, you can!
+### Installation
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+1. Clone the repository:
+```sh
+git clone https://github.com/genshai11/chunks-ec-web-app-v0.git
+cd chunks-ec-web-app-v0
+```
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+2. Install dependencies:
+```sh
+npm install
+# or
+bun install
+```
+
+3. Set up environment variables:
+Create a `.env` file in the root directory with the following variables:
+```env
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+VITE_DEEPGRAM_API_KEY=your_deepgram_api_key
+```
+
+4. Start the development server:
+```sh
+npm run dev
+# or
+bun run dev
+```
+
+5. Open your browser and navigate to `http://localhost:5173`
+
+## Building for Production
+
+To create a production build:
+
+```sh
+npm run build
+# or
+bun run build
+```
+
+## Mobile Deployment
+
+The app supports mobile platforms through Capacitor:
+
+```sh
+# Sync dependencies for mobile
+npm run cap:sync
+
+# Build for mobile
+npm run build:mobile
+
+# Open in Android Studio
+npm run cap:android
+
+# Open in Xcode
+npm run cap:ios
+```
+
+## Contributing
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Make your changes
+4. Commit your changes (`git commit -m 'Add amazing feature'`)
+5. Push to the branch (`git push origin feature/amazing-feature`)
+6. Open a Pull Request
+
+## License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
